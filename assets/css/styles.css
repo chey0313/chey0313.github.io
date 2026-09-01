@@ -462,7 +462,7 @@ a:hover {
   display: grid;
   grid-template-columns: 120px auto;
   justify-content: center;
-  align-items: center;
+  align-items: stretch;
   min-height: 150px;
   padding: 12px;
   column-gap: 14px;
@@ -474,6 +474,7 @@ a:hover {
   object-fit: cover;
   display: block;
   border-radius: 14px;
+  align-self: center;
 }
 
 .card-body {
@@ -483,6 +484,11 @@ a:hover {
   justify-content: center;
   align-items: center;
   text-align: center;
+}
+
+/* Top-align person cards so names, roles and tags line up across a row */
+.person-card .card-body {
+  justify-content: flex-start;
 }
 
 .person-card .pi-tags {
