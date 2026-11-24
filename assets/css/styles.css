@@ -447,6 +447,9 @@ a:hover {
 .cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  /* Equalize every row to the tallest card, so cards with fewer
+     interest tags are the same size as those with three. */
+  grid-auto-rows: 1fr;
   gap: 14px;
 }
 
@@ -460,8 +463,9 @@ a:hover {
 .person-card {
   grid-column: span 1;
   display: grid;
-  grid-template-columns: 120px auto;
-  justify-content: center;
+  /* The body column fills the remaining width so the photo always sits
+     at the card's left padding, keeping photos aligned across the grid. */
+  grid-template-columns: 120px minmax(0, 1fr);
   align-items: stretch;
   min-height: 150px;
   padding: 12px;
@@ -718,6 +722,8 @@ a:hover {
   }
   .cards {
     grid-template-columns: 1fr;
+    /* Single column: let each card size to its own content. */
+    grid-auto-rows: auto;
   }
   .brand {
     min-width: unset;
