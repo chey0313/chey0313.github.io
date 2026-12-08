@@ -16,5 +16,21 @@ window.NEWS_DATA = [
       "HoliSafe: Holistic Safety Benchmarking and Modeling with Safety Meta Token for Vision-Language Model.",
     body: null,
   },
+  {
+    type: "Publication",
+    date: "2026-11-28",
+    title: "One paper accepted to ACM SAC 2027.",
+    excerpt:
+      "Server-Side LoRA Scaling for Zeroth-Order Federated Fine-Tuning under Heterogeneous Quantization.",
+    body: null,
+  },
+  {
+    type: "Publication",
+    date: "2026-12-09",
+    title: "One paper accepted to AAAI 2027.",
+    excerpt:
+      "Q-Steer: Query-Side Target-Evidence-Guided Embedding Reorientation for Vision-Language Test-Time Adaptation.",
+    body: null,
+  },
 ];
 
